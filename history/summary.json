@@ -5,11 +5,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/cs.k8s.io.ico",
     "slug": "kubernetes-hound",
     "status": "down",
-    "uptime": "99.49%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "98.12%",
-    "uptimeYear": "98.07%",
+    "uptime": "99.48%",
+    "uptimeDay": "92.99%",
+    "uptimeWeek": "99.00%",
+    "uptimeMonth": "97.89%",
+    "uptimeYear": "98.05%",
     "time": 164,
     "timeDay": 68,
     "timeWeek": 153,
@@ -86,7 +86,7 @@
       "2026-10-21": 299,
       "2026-12-01": 106,
       "2026-11-30": 717,
-      "2026-12-12": 0
+      "2026-12-12": 101
     }
   },
   {
@@ -106,7 +106,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-12": 724,
+      "2026-12-12": 824,
       "2026-12-11": 1440,
       "2026-12-10": 1440,
       "2026-12-09": 1440,
